@@ -17,3 +17,18 @@ class RunState(StrEnum):
 class Verdict(StrEnum):
     APPROVE = "approve"
     REJECT = "reject"
+
+
+class ShipmentState(StrEnum):
+    OPEN = "open"
+    SUSPENDED = "suspended"
+    CLOSED = "closed"
+
+
+class ShipmentEvent(StrEnum):
+    CREATED = "created"
+    LOADED = "loaded"
+    DELIVERED = "delivered"
+    SUSPENDED = "suspended"
+    RESUMED = "resumed"
+    CLOSED = "closed"
